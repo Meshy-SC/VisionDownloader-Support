@@ -28,7 +28,7 @@
 
   <main class="container">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: October 7, 2026 · Last updated: October 19, 2026</p>
+    <p class="meta">Effective date: October 7, 2026 · Last updated: December 6, 2026</p>
 
     <div class="callout">
       <strong class="callout-title">The short version</strong>
@@ -70,7 +70,7 @@
       <li>
         <strong>The pages you visit, to find their videos:</strong> which requests a page makes for
         video, audio, playlists and subtitles, and the headers the site's own player sends with
-        them; the page's title and address, its video poster and a few frames of the video that is
+        them; the text of a stream's playlist, which lists its qualities, audio and subtitles; the page's title and address, its video poster and a few frames of the video that is
         playing, to name and preview each video in the list; and the player's settings in the
         page's scripts, which often name a video before it plays.
       </li>
@@ -96,15 +96,18 @@
     <p>
       For each site, the extension also remembers which way of asking its server for a video
       worked — for example, naming the page or the player as the referrer — so that the next
-      download from that site asks the same way first. This holds the server's name and the way
-      that worked — no address of a page or video, and no token — stays in memory until the
+      download from that site asks the same way first. It holds only the server's name and the way
+      that worked — no address of a page or video, and no token — and stays in memory until the
       browser closes, and is never taken from a private (incognito) window.
     </p>
 
     <h2 id="keeps">3. What it keeps, on your computer</h2>
     <ul>
-      <li>Your settings, including the folder you picked with Save as…, if you picked one: its
-        name, and your browser's permission to save files into it.</li>
+      <li>Your settings, including the folder you chose for downloads in the settings (Where
+        videos go → Choose folder…), if you chose one: its name, and your browser's permission to
+        save files into it.</li>
+      <li>Where your last download was saved — the folder's path on your computer — so that the
+        next one goes to the same place and Save as… opens there.</li>
       <li>
         A history of your downloads — the file name and where it was saved, the title, site and
         page address, the video's own address (so that you can download it again), its format,
@@ -154,7 +157,9 @@
     <h2 id="limited-use">6. How the information is used</h2>
     <p>
       Vision Downloader's use of the information it handles complies with the Chrome Web Store
-      User Data Policy, including the Limited Use requirements. The extension uses that
+      User Data Policy, including the Limited Use requirements, and with the add-on policies of
+      Microsoft Edge Add-ons and Firefox Add-ons; the same extension, handling the same
+      information, is published in all three. The extension uses that
       information only to find the videos on the pages you visit and to save the ones you choose.
       It is never transferred or sold to anyone, never used for advertising, never used to judge
       creditworthiness or for lending, and never read by people — it never leaves your computer
@@ -166,7 +171,8 @@
       Videos can be on any site, so the extension can see the pages you visit; it uses that only to
       find their videos and fetch the one you choose. Its other permissions save files to your
       Downloads folder, keep your settings and history, and add the right-click menu and the side
-      panel. Notifications are asked for only if you turn them on.
+      panel (in Firefox, the sidebar). A folder outside Downloads is written into only after you
+      choose it in the settings, and your browser asks you to allow it. Notifications are asked for only if you turn them on.
     </p>
 
     <h2 id="children">8. Children</h2>
